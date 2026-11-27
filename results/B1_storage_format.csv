@@ -1,0 +1,7 @@
+cores,storage,query,median_seconds
+local[1],raw CSV.gz (parse on the fly),monthly mean,20.47
+local[1],Parquet (columnar),monthly mean,1.97
+local[1],Parquet cached in memory,monthly mean,1.18
+local[2],raw CSV.gz (parse on the fly),monthly mean,14.43
+local[2],Parquet (columnar),monthly mean,1.15
+local[2],Parquet cached in memory,monthly mean,1.26

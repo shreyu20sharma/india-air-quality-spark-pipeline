@@ -1,0 +1,8 @@
+# never commit your data.gov.in API key
+api_key.txt
+# raw data is downloaded separately (see data/README.md)
+data/*.csv
+data/*.csv.gz
+stream/
+logs/
+*.log

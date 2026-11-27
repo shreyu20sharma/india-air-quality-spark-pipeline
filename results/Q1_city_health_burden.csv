@@ -1,0 +1,170 @@
+city,state,days_observed,mean_aqi,pct_days_poor_or_worse,pct_days_very_poor_or_worse,pct_days_good_or_satisfactory
+Ghaziabad,Uttar Pradesh,2361,229.9,56.2,29.8,16.2
+Bhiwadi,Rajasthan,2062,220.2,55.9,23.1,12.7
+Noida,Uttar Pradesh,2366,214.8,50.8,24.6,18.3
+Saharsa,Bihar,634,206.4,50.8,21.8,20.2
+Delhi,Delhi,2536,211.1,50.7,22.2,18.8
+Baghpat,Uttar Pradesh,1653,202.0,48.5,22.4,23.6
+Faridabad,Haryana,2352,203.9,47.2,21.0,19.6
+Gurugram,Haryana,2365,200.9,47.2,17.8,18.4
+Singrauli,Madhya Pradesh,2007,190.5,46.6,15.4,25.7
+Meerut,Uttar Pradesh,1565,191.3,46.3,17.7,24.8
+Darbhanga,Bihar,427,200.6,46.1,24.8,29.3
+Katihar,Bihar,712,207.5,45.2,25.6,18.5
+Bulandshahr,Uttar Pradesh,1931,190.9,45.1,17.3,26.4
+Siwan,Bihar,678,200.8,44.8,22.4,25.1
+Munger,Bihar,714,194.9,44.0,16.4,17.9
+Bhagalpur,Bihar,761,188.3,42.6,19.6,26.5
+Muzaffarpur,Bihar,2261,187.1,42.6,19.4,31.4
+Patna,Bihar,2282,188.1,42.1,18.1,26.1
+Muzaffarnagar,Uttar Pradesh,1786,185.8,41.4,15.3,25.4
+Dharuhera,Haryana,1567,186.3,41.4,13.5,22.5
+Samastipur,Bihar,596,184.2,39.3,17.8,24.5
+Lucknow,Uttar Pradesh,2273,180.2,38.4,15.5,29.4
+Manesar,Haryana,1702,174.1,37.4,10.3,27.0
+Ballabgarh,Haryana,1706,174.8,36.2,13.0,26.3
+Bettiah,Bihar,704,169.6,35.7,13.1,31.5
+Hisar,Haryana,1602,174.1,35.5,11.9,27.0
+Araria,Bihar,680,165.5,35.1,11.0,33.5
+Motihari,Bihar,705,163.0,34.8,12.8,35.6
+Arrah,Bihar,647,175.1,33.7,12.1,24.3
+Kishanganj,Bihar,716,157.7,33.5,12.0,40.6
+Charkhi Dadri,Haryana,1199,168.9,33.4,8.8,26.0
+Varanasi,Uttar Pradesh,2311,158.5,33.3,12.1,40.6
+Jodhpur,Rajasthan,2349,172.1,33.2,4.6,16.4
+Hapur,Uttar Pradesh,1685,165.0,31.7,13.4,34.6
+Rohtak,Haryana,2137,161.0,31.1,10.5,34.7
+Jind,Haryana,1709,163.4,31.1,11.4,32.5
+Katni,Madhya Pradesh,1498,148.8,29.5,3.2,36.0
+Nalbari,Assam,376,152.0,29.5,4.5,33.8
+Sonipat,Haryana,1447,169.0,29.3,7.7,19.7
+Bihar Sharif,Bihar,722,151.0,27.3,7.5,34.5
+Kurukshetra ,Haryana,1743,148.2,27.3,6.8,36.9
+Rajgir,Bihar,693,148.2,26.4,10.1,39.0
+Panipat,Haryana,1557,159.5,24.9,9.7,28.3
+Gwalior,Madhya Pradesh,1399,144.3,24.9,6.4,38.7
+Howrah,West Bengal,2304,129.7,24.8,5.9,53.9
+Sasaram,Bihar,696,151.2,24.7,8.8,32.8
+Hajipur,Bihar,1350,141.5,24.6,3.7,38.9
+Vapi,Gujarat,1359,139.1,24.6,4.0,42.5
+Fatehabad,Haryana,1501,156.9,24.3,8.8,27.4
+Gaya,Bihar,2248,148.0,23.6,6.7,35.1
+Surat,Gujarat,376,149.2,23.1,2.9,32.2
+Guwahati,Assam,1752,125.6,22.3,4.1,53.3
+Bhiwani,Haryana,1657,148.0,21.9,5.9,33.9
+Agra,Uttar Pradesh,2122,139.9,21.9,9.0,44.4
+Mandi Gobindgarh,Punjab,2164,141.2,21.2,2.4,34.6
+Jaipur,Rajasthan,1899,147.3,21.2,1.7,27.1
+Agartala,Tripura,1107,123.0,21.1,2.1,49.5
+Kolkata,West Bengal,2097,119.7,21.0,4.6,57.7
+Karnal,Haryana,1714,132.8,20.7,3.4,42.9
+Asansol,West Bengal,1920,131.9,20.6,3.0,44.9
+Narnaul,Haryana,1647,137.2,20.1,3.8,36.7
+Kaithal,Haryana,1732,139.2,19.7,5.8,40.2
+Rourkela,Odisha,396,135.7,19.4,0.8,37.1
+Baddi,Himachal Pradesh,612,154.0,19.1,5.2,19.6
+Sirsa,Haryana,1685,134.5,17.4,3.6,38.9
+Ambala,Haryana,1710,132.9,17.3,3.9,42.3
+Yamuna Nagar,Haryana,2277,141.3,17.0,1.1,30.3
+Baripada,Odisha,371,127.8,16.7,1.3,39.9
+Ankleshwar,Gujarat,1528,130.5,16.6,1.2,41.1
+Talcher,Odisha,1835,133.0,16.4,5.3,41.0
+Jabalpur,Madhya Pradesh,1517,128.3,15.8,1.6,41.6
+Siliguri,West Bengal,1887,109.9,15.6,3.7,60.9
+Kalyan,Maharashtra,1368,126.3,14.8,1.0,43.1
+Ludhiana,Punjab,2250,126.4,14.6,2.9,45.6
+Mandideep,Madhya Pradesh,2083,121.5,14.5,0.9,44.7
+Suakati,Odisha,365,127.8,13.7,1.6,39.2
+Jorapokhar,Jharkhand,1070,133.8,13.6,3.1,34.3
+Vatva,Gujarat,1700,131.5,13.5,1.9,33.9
+Ujjain,Madhya Pradesh,2092,134.0,13.3,0.6,31.6
+Khurja,Uttar Pradesh,547,123.8,13.0,0.4,42.8
+Kanpur,Uttar Pradesh,1094,116.8,13.0,2.6,49.0
+Ahmedabad,Gujarat,2181,134.8,12.9,1.1,31.4
+Kota,Rajasthan,2164,125.3,12.2,1.2,40.9
+Amritsar,Punjab,2170,120.8,11.8,2.0,45.9
+Nandesari,Gujarat,708,116.0,10.6,0.8,44.6
+Brajrajnagar,Odisha,1425,118.3,10.3,0.8,46.7
+Vrindavan,Uttar Pradesh,849,120.1,10.0,2.5,42.8
+Chandigarh,Chandigarh,1579,113.9,9.6,1.2,47.3
+Firozabad,Uttar Pradesh,882,111.7,9.5,2.3,53.5
+Pali,Rajasthan,2124,126.1,9.3,1.1,37.1
+Rupnagar,Punjab,1776,116.6,8.8,0.9,46.3
+Mandikhera,Haryana,1657,109.0,8.8,1.3,54.3
+Indore,Madhya Pradesh,1553,113.9,8.6,0.0,46.7
+Visakhapatnam,Andhra Pradesh,2186,114.6,8.5,0.6,47.7
+Jalandhar,Punjab,2096,114.0,8.4,0.5,46.4
+Bathinda,Punjab,1864,112.6,8.0,2.5,49.1
+Prayagraj,Uttar Pradesh,939,110.8,7.9,0.5,49.6
+Panchkula,Haryana,2075,104.0,7.8,0.4,59.0
+Mumbai,Maharashtra,2503,109.9,7.7,0.1,52.9
+Moradabad,Uttar Pradesh,780,123.1,7.4,1.0,37.4
+Sagar,Madhya Pradesh,402,107.8,7.2,0.5,54.7
+Patiala,Punjab,2095,105.9,7.1,0.9,53.5
+Nagpur,Maharashtra,1924,103.1,6.8,0.5,61.3
+Udaipur,Rajasthan,2143,115.2,6.5,0.2,45.3
+Gorakhpur,Uttar Pradesh,884,96.2,6.1,1.2,59.5
+Pithampur,Madhya Pradesh,2181,117.3,6.1,0.2,38.9
+Manguraha,Bihar,532,92.6,5.8,0.4,63.3
+Bhopal,Madhya Pradesh,2144,112.2,5.8,0.2,42.2
+Khanna,Punjab,2021,101.0,5.5,0.4,59.0
+Chandrapur,Maharashtra,1846,101.5,4.9,0.6,56.0
+Alwar,Rajasthan,2111,98.7,4.4,0.6,64.5
+Amaravati,Andhra Pradesh,1981,78.0,4.3,0.1,75.6
+Rajamahendravaram,Andhra Pradesh,2141,84.4,4.1,0.1,71.0
+Srinagar,Jammu and Kashmir,806,82.1,4.0,0.0,74.2
+Damoh,Madhya Pradesh,1706,69.9,3.7,0.3,79.5
+Dehradun,Uttarakhand,460,96.0,3.5,0.2,60.4
+Pune,Maharashtra,2079,105.2,3.5,0.2,54.9
+Ajmer,Rajasthan,2121,108.2,3.0,0.0,46.9
+Satna,Madhya Pradesh,1997,91.0,2.8,0.5,67.6
+Aurangabad,Maharashtra,2087,96.0,2.7,0.1,61.5
+Imphal,Manipur,443,99.5,2.7,0.0,66.1
+Bareilly,Uttar Pradesh,568,92.8,2.6,0.0,61.1
+Kochi,Kerala,1211,90.4,2.5,0.0,69.6
+Bhilai,Chhattisgarh,449,70.3,2.2,0.0,84.4
+Vijayawada,Andhra Pradesh,911,74.3,2.0,0.3,85.8
+Gandhinagar,Gujarat,1705,90.2,1.6,0.0,66.9
+Kolar,Karnataka,987,72.0,1.3,1.1,82.7
+Nashik,Maharashtra,2017,84.5,1.3,0.0,66.2
+Udupi,Karnataka,437,87.7,1.1,0.5,70.9
+Bidar,Karnataka,565,80.5,1.1,0.2,73.3
+Gadag,Karnataka,890,57.3,1.0,1.0,94.0
+Solapur,Maharashtra,1666,98.0,1.0,0.0,51.9
+Hubballi,Karnataka,1715,82.3,0.9,0.2,72.1
+Chennai,Tamil Nadu,2270,81.7,0.9,0.0,79.7
+Shillong,Meghalaya,1255,47.5,0.8,0.0,91.7
+Kollam,Kerala,1182,84.6,0.7,0.0,79.9
+Raichur,Karnataka,844,87.0,0.5,0.0,65.9
+Gangtok,Sikkim,569,48.6,0.4,0.0,95.4
+Mangalore,Karnataka,999,72.9,0.4,0.0,84.7
+Davanagere,Karnataka,798,58.5,0.4,0.0,87.0
+Bagalkot,Karnataka,1276,52.5,0.3,0.0,94.8
+Maihar,Madhya Pradesh,1353,57.8,0.3,0.0,93.3
+Bilaspur,Chhattisgarh,682,79.6,0.3,0.0,82.6
+Coimbatore,Tamil Nadu,1192,63.2,0.3,0.1,91.7
+Chikkaballapur,Karnataka,1804,70.1,0.3,0.0,82.0
+Kozhikode,Kerala,1021,58.3,0.2,0.1,98.7
+Hyderabad,Telangana,2435,91.2,0.2,0.0,60.5
+Yadgir,Karnataka,1273,67.6,0.2,0.0,86.0
+Ramanathapuram,Tamil Nadu,449,53.9,0.2,0.0,91.3
+Ernakulam,Kerala,824,69.6,0.1,0.0,86.0
+Kannur,Kerala,1238,67.0,0.1,0.0,89.3
+Thiruvananthapuram,Kerala,2251,61.1,0.1,0.0,91.6
+Aizawl,Mizoram,1196,41.6,0.1,0.0,93.4
+Anantapur,Andhra Pradesh,425,66.6,0.0,0.0,92.0
+Thrissur,Kerala,873,72.9,0.0,0.0,83.5
+Sivasagar,Assam,447,39.5,0.0,0.0,100.0
+Bengaluru,Karnataka,2533,74.5,0.0,0.0,84.3
+Thoothukudi,Tamil Nadu,1075,55.7,0.0,0.0,97.8
+Chamarajanagar,Karnataka,1085,45.3,0.0,0.0,99.2
+Eloor,Kerala,1381,60.2,0.0,0.0,95.4
+Ramanagara,Karnataka,1388,60.4,0.0,0.0,90.4
+Shivamogga,Karnataka,1174,59.2,0.0,0.0,95.2
+Mysuru,Karnataka,1413,53.4,0.0,0.0,98.2
+Vijayapura,Karnataka,1215,55.8,0.0,0.0,98.4
+Hassan,Karnataka,795,66.1,0.0,0.0,90.3
+Chikkamagaluru,Karnataka,1234,50.1,0.0,0.0,98.5
+Madikeri,Karnataka,1088,43.7,0.0,0.0,99.0
+Ooty,Tamil Nadu,399,61.9,0.0,0.0,93.7
+Raipur,Chhattisgarh,369,84.6,0.0,0.0,63.4

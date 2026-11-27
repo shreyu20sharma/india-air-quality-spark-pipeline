@@ -1,0 +1,4 @@
+model,MAE,RMSE,category_accuracy_pct,unhealthy_alert_recall_pct,unhealthy_alert_precision_pct
+Linear regression (Spark),21.0,31.6,73.0,74.3,77.4
+Persistence: tomorrow = today,21.4,33.6,73.2,75.3,75.1
+Seasonal normal (city-month),38.9,53.7,53.2,62.6,54.2

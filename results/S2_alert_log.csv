@@ -1,0 +1,15 @@
+batch_time,city,state,stations,aqi,category,dominant_pollutant,normal_for_month,z_score,alert
+2026-11-26 20:02:00,Jalandhar,Punjab,1,310.0,Very Poor,PM2.5,192.3,1.87,HEALTH ALERT: Very Poor
+2026-11-26 20:02:00,Khanna,Punjab,1,321.0,Very Poor,PM2.5,169.4,2.2,HEALTH ALERT: Very Poor; ANOMALY: 2.2 std above normal
+2026-11-26 20:05:00,Anpara,Uttar Pradesh,1,319.0,Very Poor,PM2.5,,,HEALTH ALERT: Very Poor
+2026-11-26 20:05:00,Udaipur,Rajasthan,1,259.0,Poor,PM2.5,158.9,2.07,ANOMALY: 2.1 std above normal
+2026-11-26 20:05:00,Ballabgarh,Haryana,1,322.0,Very Poor,PM10,272.0,0.61,HEALTH ALERT: Very Poor
+2026-11-26 20:10:00,Anpara,Uttar Pradesh,1,319.0,Very Poor,PM2.5,,,HEALTH ALERT: Very Poor
+2026-11-26 20:10:00,Udaipur,Rajasthan,1,259.0,Poor,PM2.5,158.9,2.07,ANOMALY: 2.1 std above normal
+2026-11-26 20:10:00,Ballabgarh,Haryana,1,322.0,Very Poor,PM10,272.0,0.61,HEALTH ALERT: Very Poor
+2026-11-26 21:01:00,Anpara,Uttar Pradesh,1,319.0,Very Poor,PM2.5,,,HEALTH ALERT: Very Poor
+2026-11-26 21:01:00,Udaipur,Rajasthan,1,259.0,Poor,PM2.5,158.9,2.07,ANOMALY: 2.1 std above normal
+2026-11-26 21:01:00,Ballabgarh,Haryana,1,332.0,Very Poor,PM10,272.0,0.73,HEALTH ALERT: Very Poor
+2026-11-26 21:06:00,Anpara,Uttar Pradesh,1,320.0,Very Poor,PM2.5,,,HEALTH ALERT: Very Poor
+2026-11-26 21:06:00,Udaipur,Rajasthan,1,258.0,Poor,PM2.5,158.9,2.05,ANOMALY: 2.1 std above normal
+2026-11-26 21:06:00,Ballabgarh,Haryana,1,332.0,Very Poor,PM10,272.0,0.73,HEALTH ALERT: Very Poor
