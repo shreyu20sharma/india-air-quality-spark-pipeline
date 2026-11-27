@@ -6,7 +6,7 @@ Batch and real-time analysis of India's Central Pollution Control Board (CPCB) a
 government AQI feed**, processed with HDFS, Spark SQL and Spark Streaming.
 
 > MDS582-4 Big Data project · Shreya Sharma (2548046), 4MDS, Team 17 · CHRIST (Deemed to be University)
-> Full report: [`docs/AQI_BigData_Project_Report.pdf`](docs/AQI_BigData_Project_Report.pdf)
+> Full report: [`docs/AQI BigData Project Report 2548046.pdf`](docs/AQI%20BigData%20Project%20Report%202548046.pdf)
 
 ![Architecture](charts/c0_architecture.png)
 
